@@ -295,7 +295,7 @@
 const SERVICE_UUID = "0000fff0-0000-1000-8000-00805f9b34fb";
 const WRITE_UUID   = "0000fff2-0000-1000-8000-00805f9b34fb";
 const NOTIFY_UUID  = "0000fff1-0000-1000-8000-00805f9b34fb";
-const DEVICE_NAME_FILTER = "CONIX_SLEEP";
+const DEVICE_NAME_FILTER = "CONIX";
 
 const DEVICE_CODE = 0x06;
 const CMD_START_COLLECT = 0x10;
@@ -990,7 +990,7 @@ async function scanDevices(){
     sel.innerHTML = "";
     const opt = document.createElement("option");
     opt.value = device.id;
-    opt.textContent = (device.name||"CONIX_SLEEP") + "  -  " + device.id;
+    opt.textContent = (device.name||"CONIX") + "  -  " + device.id;
     sel.appendChild(opt);
     setStatus("已选择设备: "+(device.name||"未知")+"，点击连接");
   }catch(e){
